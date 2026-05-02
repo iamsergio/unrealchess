@@ -1,0 +1,879 @@
+{
+	"folders": [
+		{
+			"name": "Chess",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+		}
+	],
+	"settings": {
+		"typescript.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.linux": {
+			"PATH": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64:${env:PATH}",
+			"DOTNET_ROOT": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64",
+			"DOTNET_HOST_PATH": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "Chess Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Debug",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Debug",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Chess Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Debug",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"DebugGame",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"DebugGame",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Chess Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"DebugGame",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Development",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Development",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Chess Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Development",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Test",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Test",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Chess Linux Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Test",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Shipping",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Shipping",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Chess Linux Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess Linux Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"Linux",
+					"Shipping",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Debug",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Debug",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Chess LinuxArm64 Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Debug",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"DebugGame",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"DebugGame",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Chess LinuxArm64 DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"DebugGame",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Development",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Development",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Chess LinuxArm64 Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Development",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Test",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Test",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Chess LinuxArm64 Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Test",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Shipping",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Shipping",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Chess LinuxArm64 Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "Chess LinuxArm64 Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Chess",
+					"LinuxArm64",
+					"Shipping",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "ChessEditor Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ChessEditor",
+					"Linux",
+					"Debug",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "ChessEditor Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ChessEditor",
+					"Linux",
+					"Debug",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ChessEditor Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "ChessEditor Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ChessEditor",
+					"Linux",
+					"Debug",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "ChessEditor Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ChessEditor",
+					"Linux",
+					"DebugGame",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "ChessEditor Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ChessEditor",
+					"Linux",
+					"DebugGame",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ChessEditor Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "ChessEditor Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ChessEditor",
+					"Linux",
+					"DebugGame",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "ChessEditor Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ChessEditor",
+					"Linux",
+					"Development",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "ChessEditor Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ChessEditor",
+					"Linux",
+					"Development",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ChessEditor Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			},
+			{
+				"label": "ChessEditor Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ChessEditor",
+					"Linux",
+					"Development",
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch Chess (Debug)",
+				"request": "launch",
+				"program": "/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Binaries/Linux/Chess-Linux-Debug",
+				"preLaunchTask": "Chess Linux Debug Build",
+				"args": [
+				],
+				"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Chess (DebugGame)",
+				"request": "launch",
+				"program": "/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Binaries/Linux/Chess-Linux-DebugGame",
+				"preLaunchTask": "Chess Linux DebugGame Build",
+				"args": [
+				],
+				"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Chess (Development)",
+				"request": "launch",
+				"program": "/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Binaries/Linux/Chess",
+				"preLaunchTask": "Chess Linux Development Build",
+				"args": [
+				],
+				"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Chess (Test)",
+				"request": "launch",
+				"program": "/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Binaries/Linux/Chess-Linux-Test",
+				"preLaunchTask": "Chess Linux Test Build",
+				"args": [
+				],
+				"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Chess (Shipping)",
+				"request": "launch",
+				"program": "/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Binaries/Linux/Chess-Linux-Shipping",
+				"preLaunchTask": "Chess Linux Shipping Build",
+				"args": [
+				],
+				"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch ChessEditor (Debug)",
+				"request": "launch",
+				"program": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
+				"preLaunchTask": "ChessEditor Linux Debug Build",
+				"args": [
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject"
+				],
+				"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch ChessEditor (DebugGame)",
+				"request": "launch",
+				"program": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
+				"preLaunchTask": "ChessEditor Linux DebugGame Build",
+				"args": [
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject"
+				],
+				"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch ChessEditor (Development)",
+				"request": "launch",
+				"program": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Binaries/Linux/UnrealEditor",
+				"preLaunchTask": "ChessEditor Linux Development Build",
+				"args": [
+					"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject"
+				],
+				"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Linux Development Build",
+				"program": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Build/BatchFiles/RunUBT.bat",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Chess.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64:${env:PATH}",
+					"DOTNET_ROOT": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64",
+					"DOTNET_HOST_PATH": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/mnt/ugreen_yocto/unreal/UnrealEngine"
+			}
+		]
+	}
+}

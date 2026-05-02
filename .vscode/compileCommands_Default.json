@@ -1,0 +1,26 @@
+[
+	{
+		"file": "/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Source/Chess/Chess.Build.cs",
+		"arguments": [
+			"/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/.vscode/compileCommands_Default/Chess.1.rsp"
+		],
+		"directory": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Source/Chess/Chess.cpp",
+		"arguments": [
+			"/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/.vscode/compileCommands_Default/Chess.1.rsp"
+		],
+		"directory": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Source/Chess/Chess.h",
+		"arguments": [
+			"/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/.vscode/compileCommands_Default/Chess.1.rsp"
+		],
+		"directory": "/mnt/ugreen_yocto/unreal/UnrealEngine/Engine/Source"
+	}
+]

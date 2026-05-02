@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Source/Chess/Chess.Build.cs",
+		"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Source/Chess.Target.cs",
+		"/data/secured/flatpak_homes/unreal/UnrealProjects/Chess/Source/ChessEditor.Target.cs"
+	],
+	"EngineVersion": "5.7.4"
+}
